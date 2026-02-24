@@ -1,0 +1,7 @@
+/.venv
+/data
+/data_processed
+eval.ipynb
+get_speeches_from_bad_xml.ipynb
+merge_speeches.ipynb
+scrape_protocols.ipynb
